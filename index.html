@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!DOCTYPE html>
+<html>
+<head>
+    <title>CineBook - Movie Tickets</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="background"></div>
+
+<div class="login-box" id="login">
+    <h1>🎬 CineBook</h1>
+    <h3>Login</h3>
+
+    <input type="text" id="username" placeholder="Username">
+    <input type="password" id="password" placeholder="Password">
+
+    <button onclick="login()">Login</button>
+</div>
+
+
+<div class="main" id="main">
+
+<h1 class="title">Now Showing</h1>
+
+<div class="movies">
+
+<div class="card">
+<img src="images/movie1.jpg">
+<h2>peddi</h2>
+<button onclick="selectMovie('peddi')">
+Book Ticket
+</button>
+</div>
+
+
+<div class="card">
+<img src="images/movie2.jpg">
+<h2>paradise</h2>
+<button onclick="selectMovie('paradise)">
+Book Ticket
+</button>
+</div>
+
+
+<div class="card">
+<img src="images/movie3.jpg">
+<h2>toxic</h2>
+<button onclick="selectMovie('toxic')">
+Book Ticket
+</button>
+</div>
+
+</div>
+
+
+<div class="booking">
+
+<h2 id="movieName">Select Movie</h2>
+
+<div class="seats">
+
+<button class="seat">A1</button>
+<button class="seat">A2</button>
+<button class="seat">A3</button>
+<button class="seat">B1</button>
+<button class="seat">B2</button>
+<button class="seat">B3</button>
+
+</div>
+
+
+<button class="confirm" onclick="book()">
+Confirm Booking
+</button>
+
+</div>
+
+
+</div>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
+</body>
+</html>
